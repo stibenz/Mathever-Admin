@@ -1375,7 +1375,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_j2hi7")
 }],
-"loop": true,
+"loop": false,
 "name": &"attack",
 "speed": 12.0
 }, {
@@ -1480,7 +1480,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_8f360")
 }],
-"loop": true,
+"loop": false,
 "name": &"idle",
 "speed": 7.0
 }]
@@ -1523,6 +1523,5 @@ offset = Vector2(0, 20)
 [node name="Sparky" type="AnimatedSprite2D" parent="." unique_id=216383517]
 visible = false
 sprite_frames = SubResource("SpriteFrames_8nmj7")
-animation = &"idle"
-autoplay = "idle"
+animation = &"attack"
 offset = Vector2(0, 20)
